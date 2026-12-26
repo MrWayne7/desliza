@@ -1,0 +1,13 @@
+{
+  "name": "desliza",
+  "version": "1.0.0",
+  "description": "A subtle scroll hint for landing pages. One web component, no dependencies.",
+  "main": "desliza.js",
+  "files": ["desliza.js", "README.es.md"],
+  "scripts": { "test": "node --test" },
+  "devDependencies": { "playwright": "^1.50.0" },
+  "keywords": ["scroll", "scroll-hint", "scroll-indicator", "web-component", "landing-page", "accessibility"],
+  "repository": { "type": "git", "url": "git+https://github.com/MrWayne7/desliza.git" },
+  "author": "BASHI (https://github.com/MrWayne7)",
+  "license": "MIT"
+}

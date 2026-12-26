@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>desliza: un aviso sutil para bajar</title>
+<style>
+body{margin:0;font:18px/1.5 Georgia,serif;color:#20302b;background:#f1eee4}
+header{min-height:100svh;box-sizing:border-box;padding:14vh 7vw;background:#b9d3c2}
+h1{font-size:clamp(56px,13vw,150px);line-height:.9;letter-spacing:-.06em;margin:0 0 24px;font-weight:400}
+p{max-width:34em;margin:0 0 18px}
+main{padding:12vh 7vw 20vh}
+pre{overflow:auto;padding:20px;background:#20302b;color:#f1eee4;font-size:14px}
+</style>
+</head>
+<body>
+<header><h1>desliza</h1><p>Espera un momento sin tocar nada. Si la página sigue hacia abajo, aparece un aviso discreto. Apenas bajas, se va.</p></header>
+<main id="uso"><p>Una etiqueta y un script:</p>
+<pre>&lt;desliza-hint&gt;&lt;/desliza-hint&gt;
+&lt;script src="desliza.js" defer&gt;&lt;/script&gt;</pre>
+<p style="margin-bottom:70vh">Recarga arriba del todo para verlo de nuevo.</p></main>
+<desliza-hint target="#uso"></desliza-hint>
+<script src="desliza.js" defer></script>
+</body>
+</html>
